@@ -5,10 +5,6 @@
 
 Software Engineering for Cloud Computing master's student, breaking and fixing things on AWS.
 
-**Focus:** cloud security → DevSecOps
-
-**Stack:** AWS · Docker · Linux · Python · Git
-
 ### Projects
 
 > Explore my projects, labs, and security tools.
@@ -29,9 +25,5 @@ Software Engineering for Cloud Computing master's student, breaking and fixing t
 </pre>
 
 For more information about my work, feel free to check out my pinned repositories or connect with me.
-
-
-### Next
-CIS benchmarks
 
 📫 thr33da-ru@proton.me
