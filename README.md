@@ -4,7 +4,7 @@
 
 ### About me
 
-> lousy, software Engineering for Cloud Computing master's student at Ibn tofail university, originally drawn to cybersecurity, now focused on cloud security—learning by breaking and fixing things on AWS.
+> lousy, Software Engineering for Cloud Computing master's student at Ibn tofail university, originally drawn to cybersecurity, now focused on cloud security—learning by breaking and fixing things on AWS.
 
 <div align="center">
 <h4>Get In Touch</h4>
