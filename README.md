@@ -32,5 +32,3 @@
 │
 └────────────────────────■■■
 </pre>
-
-For more information about my work, feel free to check out my pinned repositories or connect with me.
