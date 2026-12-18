@@ -6,11 +6,8 @@
 
 > lousy, software Engineering for Cloud Computing master's student, breaking and fixing things on AWS.
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lousyv9/)
-[![Poroton Mail](https://img.shields.io/badge/-Proton%20Mail-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:thr33da-ru@proton.me)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lousy-y-095324222/)
-
-
+[![Poroton Mail](https://img.shields.io/badge/-Proton%20Mail-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:thr33da-ru@proton.me)
 
 
 ### Projects
