@@ -21,13 +21,13 @@
 <pre>
 ┌──┤ MY PROJECTS ├───────■■■
 │
-├─◈ <a href="https://github.com/lousyscript/aws-mini-cspm">Mini-cspm</a>
+├─◈ <a href="https://github.com/lousyscript/aws-detection-lab">AWS detection lab</a>
+├─◈ <a href="https://github.com/lousyscript/aws-mini-cspm">AWS mini-cspm</a>
 ├─◈ <a href="https://github.com/lousyscript/terraform-checkov-s3">Terraform & Checkov</a>
-├─◈ <a href="https://github.com/lousyscript/aws-custom-vpc">Custom VPC</a>
-├─◈ <a href="https://github.com/lousyscript/aws-s3-static-site-security">S3 static site</a>
-├─◈ <a href="https://github.com/lousyscript/aws-ec2-iam-role">Ec2 iam role</a>
+├─◈ <a href="https://github.com/lousyscript/aws-custom-vpc">AWS custom VPC</a>
+├─◈ <a href="https://github.com/lousyscript/aws-ec2-iam-role">AWS Ec2 iam role</a>
 ├─◈ <a href="https://github.com/lousyscript/aws-cloudtrail-investigation">Aws cloudtrail</a>
-├─◈ <a href="https://github.com/lousyscript/aws-ec2-ssh-hardening">Ec2 ssh hardening</a>
+├─◈ <a href="https://github.com/lousyscript/aws-ec2-ssh-hardening">AWS Ec2 ssh hardening</a>
 ├─◈ <a href="https://github.com/lousyscript/AD-lab">Active Directory lab</a>
 │
 └────────────────────────■■■
